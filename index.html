@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Días y Meses Interactivos</title>
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #4facfe, #00f2fe);
+            text-align: center;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1{
+            color: white;
+        }
+
+        .contenedor{
+            background: white;
+            max-width: 600px;
+            margin: auto;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        select, button{
+            padding: 10px;
+            margin: 10px;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+            font-size: 16px;
+        }
+
+        button{
+            background: #007BFF;
+            color: white;
+            cursor: pointer;
+        }
+
+        button:hover{
+            background: #0056b3;
+        }
+
+        #resultado{
+            margin-top: 20px;
+            font-size: 20px;
+            font-weight: bold;
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Días y Meses Interactivos</h1>
+
+    <div class="contenedor">
+        <h2>Selecciona un mes</h2>
+
+        <select id="mes">
+            <option>Enero</option>
+            <option>Febrero</option>
+            <option>Marzo</option>
+            <option>Abril</option>
+            <option>Mayo</option>
+            <option>Junio</option>
+            <option>Julio</option>
+            <option>Agosto</option>
+            <option>Septiembre</option>
+            <option>Octubre</option>
+            <option>Noviembre</option>
+            <option>Diciembre</option>
+        </select>
+
+        <h2>Selecciona un día</h2>
+
+        <select id="dia">
+            <option>Lunes</option>
+            <option>Martes</option>
+            <option>Miércoles</option>
+            <option>Jueves</option>
+            <option>Viernes</option>
+            <option>Sábado</option>
+            <option>Domingo</option>
+        </select>
+
+        <br>
+
+        <button onclick="mostrarSeleccion()">Mostrar Selección</button>
+
+        <div id="resultado"></div>
+    </div>
+
+    <script>
+        function mostrarSeleccion() {
+            let mes = document.getElementById("mes").value;
+            let dia = document.getElementById("dia").value;
+
+            document.getElementById("resultado").innerHTML =
+                "Has seleccionado: <br>" +
+                "<span style='color:blue'>" + dia + "</span> de " +
+                "<span style='color:green'>" + mes + "</span>";
+        }
+    </script>
+    <img src="arvoles">
+
+</body>
+</html>
